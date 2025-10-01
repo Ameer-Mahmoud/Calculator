@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#17181A"
+  image: assets/images/calc_logo.png
+
+  android: true
+  ios: true
+  web: false
+
+  android_12:
+    image: assets/images/calc_logo.png
+    color: "#17181A"
