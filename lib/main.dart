@@ -1,4 +1,4 @@
-import 'package:calculator/widgets/home_screen.dart';
+import 'package:calculator/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,12 +13,10 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "calculator",
       debugShowCheckedModeBanner: false,
-      routes:{
-        HomeScreen.routeName:(context) => HomeScreen()
+      routes: {
+        HomeScreen.routeName: (context) => const HomeScreen(),
       },
-        initialRoute:HomeScreen.routeName ,
+      initialRoute: HomeScreen.routeName,
     );
   }
 }
-
-
